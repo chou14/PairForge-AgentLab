@@ -1,0 +1,6 @@
+# Copy into the relevant Codex config and replace the workspace path.
+[mcp_servers.pairforge_lab]
+command = "pairforge-lab"
+args = ["--workspace", "D:\\PairForgeLabState", "mcp", "serve"]
+required = true
+startup_timeout_sec = 20

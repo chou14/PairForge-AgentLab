@@ -1,0 +1,17 @@
+[workflow]
+max_parallel_sessions = 8
+require_explicit_corrections = true
+preserve_failed_experiments = true
+
+[causal_model]
+enforce_acyclic_causal_edges = true
+causal_relations = ["causes", "enables", "inhibits"]
+non_causal_relations = ["observes", "correlates", "confounds"]
+
+[mentoring]
+style = "feynman"
+domains = ["hermes", "causal", "modeling", "open_source_engineering"]
+
+[hermes]
+export_memory_confidence = 0.8
+export_skills = true

@@ -1,0 +1,46 @@
+PairForge-AgentLab — Reproducible Build Report
+
+Build date: 2026-06-25
+Version: 10.0.0
+License: Apache-2.0
+
+This package was rebuilt from the real PairForge V6 codebase and upgraded in place.
+It is not the earlier placeholder shell.
+
+Source metrics
+- Python modules: 24
+- Python source lines: 2680
+- Markdown documents: 13
+- Final prompt lines: 466
+- Total packaged files before manifest/report: 50
+
+Verification
+- Python compileall: PASS
+- Unit tests: PASS (6 tests)
+- CLI --help: PASS
+- CLI doctor: PASS; optional Codex availability reported UNKNOWN when the binary is not installed
+- Editable-install console entry point: PASS (tested with --no-deps); normal install must install declared dependencies
+- tree-sitter Java AST test: PASS
+- MCP initialize/tools test: PASS
+- Codex exec/court dry-run artifact generation: PASS
+- HTML knowledge export: PASS
+- Offline dashboard export: PASS
+- Live HTML/SVG/SSE Graph UI HTTP smoke: PASS
+- Blackbox JSON/JSONL/replay HTML export: PASS
+- Vue trace injection/plugin tests: PASS
+
+Environment-limited verification
+- A real browser navigation trace was not certified in the build container because Chromium may be blocked by host policy.
+  The tracer returns FAIL/UNKNOWN rather than fabricating runtime events. Run `playwright install chromium` and a local target URL on the destination machine.
+- Real Codex model execution was not run because Codex CLI/authentication is user-specific. `codex doctor` reports this explicitly; dry-run and schemas were tested.
+
+Primary capabilities
+- Multi-session shared ledger and correction/supersedes history
+- Per-root project strategy routing
+- Real tree-sitter-java AST
+- Playwright Vue runtime trace
+- Self-contained live Graph UI
+- Codex exec adapter and cognitive court
+- MCP stdio server
+- Blackbox replay
+- Obsidian HTML knowledge feedback

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PairForge-AgentLab"
+version = "10.0.0"
+description = "V10 cognitive agent lab with Hermes, causal models, Codex court, MCP, replay, and knowledge graphs. Multi-session agent lab with Hermes context export, causal world models, experiments and engineering mentorship."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+authors = [{name = "PairForge contributors"}]
+keywords = ["hermes-agent", "agent-harness", "causal-model", "multi-agent", "skills", "memory", "evaluation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent"
+]
+dependencies = [
+  "tree-sitter>=0.25,<0.26",
+  "tree-sitter-java>=0.23,<0.24",
+  "playwright>=1.52,<2"
+]
+
+[project.scripts]
+pairforge-lab = "pairforge_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

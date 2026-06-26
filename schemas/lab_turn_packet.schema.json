@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PairForge-AgentLab Turn Packet",
+  "type": "object",
+  "required": ["initiative_id", "session_id", "event_type", "phase", "message"],
+  "properties": {
+    "initiative_id": {"type": "string"},
+    "session_id": {"type": "string"},
+    "event_type": {
+      "enum": ["observation", "assumption", "question", "unknown", "hypothesis", "causal_claim", "decision", "action", "evidence", "correction", "review"]
+    },
+    "phase": {"type": "string"},
+    "message": {"type": "string", "minLength": 1},
+    "claim_key": {"type": ["string", "null"]},
+    "claim_value": {"type": ["string", "null"]},
+    "supersedes_event_id": {"type": ["string", "null"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "blocking": {"type": "boolean"}
+  }
+}
